@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>မြန်မာသမိုင်းကြောင်း</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    scroll-behavior:smooth;
+    background:#f4f6f9;
+}
+
+nav{
+    background:#0d47a1;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 20px;
+    color:white;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hamburger{
+    display:none;
+    flex-direction:column;
+    cursor:pointer;
+}
+
+.hamburger span{
+    height:3px;
+    width:25px;
+    background:white;
+    margin:4px 0;
+}
+
+@media(max-width:768px){
+    .menu{
+        position:absolute;
+        top:60px;
+        right:0;
+        background:#1565c0;
+        flex-direction:column;
+        width:250px;
+        text-align:center;
+        transform:translateX(100%);
+        transition:0.4s;
+        padding:20px 0;
+    }
+
+    .menu.active{
+        transform:translateX(0);
+    }
+
+    .hamburger{
+        display:flex;
+    }
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(to right,#2193b0,#6dd5ed);
+    color:white;
+}
+
+section{
+    margin:30px;
+    padding:30px;
+    background:aliceblue;
+    border-radius:15px;
+    box-shadow:0 6px 12px rgba(0,0,0,0.1);
+}
+
+img{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:20px auto;
+    border-radius:15px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0d47a1;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Myanmar History</div>
+
+    <div class="menu" id="menu">
+        <a href="#bagan">ပုဂံခေတ်</a>
+        <a href="#colonial">ကိုလိုနီခေတ်</a>
+        <a href="#independence">လွတ်လပ်ရေး</a>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+<header>
+    <h1>မြန်မာသမိုင်းကြောင်း</h1>
+    <p>4-2 (A) Team BANDULA's Project</p>
+</header>
+
+<section id="bagan">
+    <h2>ပုဂံခေတ် (Bagan Dynasty)</h2>
+    <img src="Bagan.jpg">
+    <p>
+    ပုဂံခေတ်သည် ၉ ရာစုမှ ၁၃ ရာစုအထိ တည်ရှိခဲ့သော မြန်မာနိုင်ငံ၏ ပထမဆုံး အင်ပါယာဖြစ်သည်။
+    အနော်ရထာမင်းသည် သာသနာရေးကို အထူးအားပေးခဲ့ပြီး သာသနာပျံ့နှံ့ရေးတွင် အရေးကြီးသော
+    အခန်းကဏ္ဍယူခဲ့သည်။ ပုဂံမြို့တွင် ဘုရား၊ စေတီနှင့် ဘာသာရေးအဆောက်အဦး ထောင်ပေါင်းများစွာ
+    တည်ဆောက်ခဲ့ပြီး ယနေ့ထိ ကမ္ဘာလှည့်ခရီးသွားများအတွက် အထင်ကရနေရာတစ်ခုဖြစ်နေဆဲဖြစ်သည်။
+    ထိုခေတ်က စိုက်ပျိုးရေး၊ ကုန်သွယ်ရေးနှင့် ယဉ်ကျေးမှုများလည်း တိုးတက်ခဲ့သည်။
+    </p>
+</section>
+
+<section id="colonial">
+    <h2>ကိုလိုနီခေတ် (British Colonial Period)</h2>
+    <img src="157.png">
+    <p>
+    ၁၈၂၄ ခုနှစ်တွင် ပထမအင်္ဂလိပ်-မြန်မာစစ်ပွဲ စတင်ခဲ့ပြီး နောက်ဆုံးတွင် မြန်မာနိုင်ငံသည်
+    အင်္ဂလန်၏ ကိုလိုနီနိုင်ငံအဖြစ် ရောက်ရှိခဲ့သည်။ ထိုခေတ်တွင် ပညာရေးစနစ်အသစ်များ
+    ထူထောင်ခဲ့သော်လည်း ဒေသခံများအတွက် စီးပွားရေးနှင့် လူမှုရေးအခက်အခဲများ များစွာရှိခဲ့သည်။
+    နိုင်ငံရေးလှုပ်ရှားမှုများ တိုးတက်လာခဲ့ပြီး လွတ်လပ်ရေးရရှိရန် ကြိုးပမ်းမှုများ
+    ဆက်လက်ပြုလုပ်ခဲ့သည်။
+    </p>
+</section>
+
+<section id="independence">
+    <h2>လွတ်လပ်ရေးရရှိခြင်း (Independence)</h2>
+    <img src="General.jpg">
+    <p>
+    ဒုတိယကမ္ဘာစစ်ပြီးနောက် မြန်မာနိုင်ငံသည် လွတ်လပ်ရေးရရှိရန် အရှိန်မြှင့်ကြိုးပမ်းခဲ့သည်။
+    ဗိုလ်ချုပ်အောင်ဆန်းနှင့် အမျိုးသားခေါင်းဆောင်များ၏ ကြိုးပမ်းမှုများကြောင့်
+    ၁၉၄၈ ခုနှစ် ဇန်နဝါရီလ ၄ ရက်နေ့တွင် မြန်မာနိုင်ငံသည် လွတ်လပ်ရေးရရှိခဲ့သည်။
+    လွတ်လပ်ရေးရရှိပြီးနောက် နိုင်ငံတည်ဆောက်ရေးနှင့် ဖွံ့ဖြိုးတိုးတက်ရေးအတွက်
+    အဆင့်ဆင့်ကြိုးပမ်းခဲ့ရသည်။
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Myanmar History Educational Website</p>
+</footer>
+
+<script>
+function toggleMenu(){
+    document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
